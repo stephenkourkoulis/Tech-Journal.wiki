@@ -1,4 +1,3 @@
-# Lab 2.2 Observing LAN Activity
 ## Questions to consider.
 ### What is a MAC address and what are its components?
 A Media Access Control (MAC) address is a 48-bit hexadecimal physical identifier that is burned into a Network Interface Controller (NIC) (00:1A:2B:3C:4D:5E). There are two components of a MAC address, the **Organizationally Unique Identifier (OUI)** and the **Network Interface Controller (NIC) specific**. The OUI is the first 6 digits **(3 octets)**, these identify the manufacturer of the NIC. The last 6 digits are unique identifier for a specific device that is assigned by the manufacturer.
